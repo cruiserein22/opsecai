@@ -1,0 +1,8 @@
+
+Socials
+  "sameAs": [
+    "https://www.facebook.com/CyberRedline/",
+    "https://www.youtube.com/@RedlineCyberSecurity/featured",
+    "https://www.linkedin.com/company/redline-cyber-security/",
+    "https://twitter.com/CyberRedline"
+  ]
